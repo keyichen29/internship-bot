@@ -1,13 +1,12 @@
-# Hardware & product-management internships (415 open)
+# Hardware & product-management internships (419 open)
 
-## Hardware & Hardware-adjacent (344)
+## Hardware & Hardware-adjacent (347)
 
 - **7-Eleven**: Robotics Engineer Intern · Irving, TX · 4d · [Apply](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Robotics-Engineering-Intern_R26_5977?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **ABB**: AI Robotics Intern- Fall 2026 · Milpitas, California, USA · Oct 28, 2026 · [Apply](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Milpitas-California-USA/AI-Robotics-Intern--Fall-2026_JR00044846) _(zshah)_
 - **ABB**: AI Robotics UI/UX Intern- Fall 2026 · Milpitas, California, USA · Aug 27, 2026 · [Apply](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Milpitas-California-USA/AI-Robotics-UI-UX-Intern--Fall-2026_JR00044847-1) _(zshah)_
 - **ABB**: Computer Engineering Intern · Greenville, SC · 9d · [Apply](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Greenville-South-Carolina-United-States-of-America/Computer-Engineering-Intern---Summer-2027_JR00048883?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **ABB**: Physical AI Robotics Simulation Intern- Fall 2026 · Milpitas, California, USA · Aug 27, 2026 · [Apply](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Milpitas-California-USA/Physical-AI-Robotics-Simulation-Intern--Fall-2026_JR00044848-1) _(zshah)_
-- **Ace Electric, Inc**: Project Engineer College Intern - Electrical Construction (Summer 2027) · Valdosta, GA, United States · Dec 19 · [Apply](https://jobright.ai/jobs/info/6a970293f5337b2cf731f60a?utm_campaign=1048&utm_source=git) _(jobright)_
 - **Acquired Data Solutions**: Test Integration Engineer Intern · Rockville, MD · 10d · [Apply](https://acquiredata.bamboohr.com/careers/26/?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Adobe**: Design Engineer Intern · SF / San Jose, CA · 9d · [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Allianz**: Digital Platforms Intern · Richmond, VA · 8d · [Apply](https://internal-careers.allianz.com/job/Richmond-Digital-Platforms-Intern-VA-23233/1460033333/?ats=successfactors&utm_source=Simplify&ref=Simplify) _(simplify)_
@@ -15,8 +14,10 @@
 - **Amazon**: ASIC Engineer Intern · Sunnyvale, CA · 1mo · [Apply](https://amazon.jobs/en/jobs/10576619/asic-engineer-intern-summer-2027?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Amazon**: Cloud Hardware Development Engineer Intern · Austin, TX / Cupertino, CA · 1mo · [Apply](https://amazon.jobs/en/jobs/10517649/cloud-hardware-development-engineer-intern-annapurna-labs-2027?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Amazon**: Software Engineer Intern - Embedded Systems · United States · 1mo · [Apply](https://amazon.jobs/en/jobs/10567914/software-development-engineer-intern-embedded-systems-summer-2027-usa?utm_source=Simplify&ref=Simplify) _(simplify)_
-- **Ambiq**: MCU Software Security Intern · Austin, TX · 0d · [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009?utm_source=Simplify&ref=Simplify) _(simplify)_
-- **Ambiq**: Physical Design Intern · Austin, TX · 10d · [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469598009?utm_source=Simplify&ref=Simplify) _(simplify)_
+- **Ambiq**: MCU Software Security Intern · Austin, TX · 1d · [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009?utm_source=Simplify&ref=Simplify) _(simplify)_
+- **Ambiq**: Physical Design Intern · Austin, TX · 11d · [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469598009?utm_source=Simplify&ref=Simplify) _(simplify)_
+- **Analog Devices**: Analog Engineering Intern · Mountain View, CA · 1mo · [Apply](https://boards.greenhouse.io/lightmatter/jobs/5473749008?utm_source=Simplify&ref=Simplify) _(simplify)_
+- **Analog Devices**: Analog Engineering Intern - Summer 2027 · Mountain View, CA · 1mo · [Apply](https://boards.greenhouse.io/lightmatter/jobs/5473774008?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Analog Devices**: Design Evaluation Engineer Intern - Summer 2027 · Wilmington, MA · 16d · [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Design-Evaluation-Engineer-Intern---Summer-2027_R268555?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Anduril**: 2027 Firmware Engineer Intern · Costa Mesa, California, United States · Oct 13, 2026 · [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5265158007?gh_jid=5265158007) _(zshah)_
 - **Anduril**: Business Systems Engineer Intern · Costa Mesa, CA · 1mo · [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5300647007?utm_source=Simplify&ref=Simplify) _(simplify)_
@@ -63,7 +64,7 @@
 - **Crane Co.**: Test Engineer Intern - Electrical Test · Burbank, CA · 3d · [Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Burbank-California/Test-Engineering-Intern--Electrical-Test-_JR103012?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **CSAA Insurance Group**: Product Strategy & Development Intern · Arizona · 29d · [Apply](https://aaaie.wd1.myworkdayjobs.com/CSAACareers2/job/Arizona---Home-Teleworkers/PS-D-Innovation-Intern_R8004?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Deeplocal**: Engineering Intern · Pittsburgh, PA · 1mo · [Apply](https://job-boards.greenhouse.io/deeplocal/jobs/8395842?utm_source=Simplify&ref=Simplify) _(simplify)_
-- **DensityAI**: Technical Intern · Mountain View, CA · 0d · [Apply](https://job-boards.greenhouse.io/densityai/jobs/4435621009?utm_source=Simplify&ref=Simplify) _(simplify)_
+- **DensityAI**: Technical Intern · Mountain View, CA · 1d · [Apply](https://job-boards.greenhouse.io/densityai/jobs/4435621009?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **DMC Engineering**: Test Systems Engineer Intern · Seattle, WA · 4d · [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5510719008?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Draper**: Analog ASIC Design Intern · Cambridge, MA · 1mo · [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Analog-ASIC-Design-Intern--Summer-2027-_JR003085?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Draper**: Optics-Physics Sensor Engineer Intern · Cambridge, MA · 1mo · [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Optics-Physics-Sensor-Engineering-Intern--Summer-2027-_JR003094?utm_source=Simplify&ref=Simplify) _(simplify)_
@@ -72,9 +73,9 @@
 - **DwyerOmega**: Manufacturing Engineering Intern - Spring 2027 Start · San Marcos, CA, United States · Dec 19 · [Apply](https://jobright.ai/jobs/info/6aedf54cbd2f33eea72d5674?utm_campaign=1048&utm_source=git) _(jobright)_
 - **DwyerOmega**: Manufacturing Engineering Intern - Spring 2027 Start · Michigan City, IN, United States · Dec 19 · [Apply](https://jobright.ai/jobs/info/6aecc3a1a9ea762a04091c27?utm_campaign=1048&utm_source=git) _(jobright)_
 - **DwyerOmega**: Sensors Engineer Intern · Westerville, OH · 1mo · [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4640964?utm_source=Simplify&ref=Simplify) _(simplify)_
-- **DwyerOmega**: Sensors Engineering Intern · Westerville, OH, United States · Dec 19 · [Apply](https://jobright.ai/jobs/info/6aecd635a2661405dc2c6c6c?utm_campaign=1048&utm_source=git) _(jobright)_
 - **Echodyne**: Radar Verification & Flight Test Intern · Kirkland, WA · 11d · [Apply](https://job-boards.greenhouse.io/echodyneinternships/jobs/4734265006?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Echodyne**: Summer Intern - Software Test Engineering · Kirkland, WA · Dec 07, 2026 · [Apply](https://job-boards.greenhouse.io/echodyneinternships/jobs/4734264006) _(zshah)_
+- **Enervexa PowerLabs**: 2027 Summer Electrical Engineering Intern (R20817) · Milpitas, CA, United States · Dec 19 · [Apply](https://jobright.ai/jobs/info/6b26e2bbb389ac6326ac63ee?utm_campaign=1048&utm_source=git) _(jobright)_
 - **Enovation Controls**: Embedded Machine Learning Engineer Intern · Tulsa, OK · 1mo · [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4646257?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Enovation Controls**: Manufacturing Engineering Test Intern · Tulsa, OK · 1mo · [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4648371?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Enovation Controls**: Manufacturing Software Engineer Intern · Tulsa, OK · 1mo · [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4648416?utm_source=Simplify&ref=Simplify) _(simplify)_
@@ -88,7 +89,7 @@
 - **Firefly Aerospace**: Electrical Engineer Intern · Cedar Park, TX · 12d · [Apply](https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Electrical-Engineering---Summer-2027_JR100493?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Firefly Aerospace**: Software Engineering Intern · Cedar Park, TX · 12d · [Apply](https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **First Citizens BancShares**: Model Risk/Validation Intern - Model Risk Management/Validation · Raleigh, NC · 16d · [Apply](https://firstcitizens.jibeapply.com/jobs/39890?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) _(simplify)_
-- **Formlabs**: Business Systems Engineer Intern · Somerville, MA · 17d · [Apply](https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896&utm_source=Simplify&ref=Simplify) _(simplify)_
+- **Formlabs**: Business Systems Engineer Intern · Somerville, MA · 18d · [Apply](https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896&utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Fresenius Medical Care**: Embedded Software Co-Op · Lawrence, MA, USA · Nov 05, 2026 · [Apply](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Lawrence-MA-USA/Embedded-Software-Co-Op_R0273960) _(zshah)_
 - **Fyntrix One**: Integrated Supply Chain & Manufacturing Internship · Ladysmith, Wisconsin, United States · Dec 19 · [Apply](https://jobright.ai/jobs/info/6b26cc8fb389ac6326ac6177?utm_campaign=1048&utm_source=git) _(jobright)_
 - **Galaxy**: 2027 Site Reliability Engineer Intern-Afton, Texas · Afton, Texas · Nov 18, 2026 · [Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6265138004) _(zshah)_
@@ -103,7 +104,7 @@
 - **GlobalFoundries**: Tapeout Engineer Intern - Tapeout Operations · Essex Junction, VT · 1mo · [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Tapeout-Engineering-Intern--Tapeout-Operations--Summer-2027-_JR-2604923?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Global​Foundries**: AI Processor Hardware/Software Integration Engineer Intern (Summer 2027) · USA - Texas - Richardson · Nov 11, 2026 · [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/AI-Processor-Hardware-Software-Integration-Engineer-Intern--Summer-2027-_JR-2604028) _(zshah)_
 - **Global​Foundries**: AI/ML Systems Engineering Intern (Summer 2027) · USA - Texas - Richardson · Oct 19, 2026 · [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/AI-ML-Systems-Engineering-Intern--Summer-2027-_JR-2604051) _(zshah)_
-- **GM Financial**: Robotic Process Automation Intern · Irving, TX · 11d · [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261394?utm_source=Simplify&ref=Simplify) _(simplify)_
+- **GM Financial**: Robotic Process Automation Intern · Irving, TX · 12d · [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261394?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Haag, a Salas O'Brien Company**: Instrumentation and Controls Co-op - Spring 2027 · Cincinnati, OH, United States · Dec 19 · [Apply](https://jobright.ai/jobs/info/6ad13bc318608b6f36f828e3?utm_campaign=1048&utm_source=git) _(jobright)_
 - **HiArc**: Software Engineering Intern · Merrimack, NH · 1mo · [Apply](https://jobs.dayforcehcm.com/en-US/twentysixd/KMCAREERSITE/jobs/10123?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **HighTower Advisors**: Advisor Products and Enablement Intern · Chicago, IL · 26d · [Apply](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9294?utm_source=Simplify&ref=Simplify) _(simplify)_
@@ -121,7 +122,7 @@
 - **HRL Laboratories**: GNC Embedded Software Engineer - Co-Op · Malibu, CA · Dec 08, 2026 · [Apply](https://jobs.lever.co/dodmg/c83a4640-9804-4c03-9964-f148665318c4) _(zshah)_
 - **Humble Robotics**: Autonomy Engineer Intern - Data · SF · 8d · [Apply](https://jobs.lever.co/humble-robotics/01948ad0-47d3-48c0-9961-340c0d8e6aeb/apply?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Hyundai Motor Company**: ADAS Perception & Machine Learning Engineering Intern · Superior Township, MI · 8d · [Apply](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Perception-&-ML-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1457639300/?ats=successfactors&utm_source=Simplify&ref=Simplify) _(simplify)_
-- **Hyundai Motor Company**: ADAS Software Engineer Intern · Superior Township, MI · 15d · [Apply](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Software-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1455680500/?ats=successfactors&utm_source=Simplify&ref=Simplify) _(simplify)_
+- **Hyundai Motor Company**: ADAS Software Engineer Intern · Superior Township, MI · 16d · [Apply](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Software-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1455680500/?ats=successfactors&utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Hyundai Motor Company**: Network/Electrical Validation Engineer Intern · Superior Township, MI · 8d · [Apply](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-NetworkElectrical-Validation-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1457637500/?ats=successfactors&utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Infleqtion**: Embedded Systems Intern - Time-Sensitive Networks · Madison, WI / Chicago, IL / Louisville, CO · 1d · [Apply](https://apply.workable.com/infleqtion/j/08C5925B21/apply?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Infleqtion**: QGG Intern · Louisville, KY · 1d · [Apply](https://apply.workable.com/infleqtion/j/7AB448C2A1/apply?utm_source=Simplify&ref=Simplify) _(simplify)_
@@ -142,10 +143,8 @@
 - **Legrand**: Firmware Engineering Intern · Reno, NV, United States · Nov 05, 2026 · [Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1809) _(zshah)_
 - **Leonardo**: Electronic Engineer Intern · Edinburgh, UK · 1mo · [Apply](https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Edinburgh/Summer-Placement-Electronic-Engineer_R0034554?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Leonardo**: Electronic Engineering MEng Intern · Edinburgh, UK / Newcastle upon Tyne, UK · 1mo · [Apply](https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Edinburgh/Electronic-Engineering-MEng--Placement_R0034557?utm_source=Simplify&ref=Simplify) _(simplify)_
-- **Lightmatter**: Analog Engineering Intern · Mountain View, CA · 1mo · [Apply](https://boards.greenhouse.io/lightmatter/jobs/5473749008?utm_source=Simplify&ref=Simplify) _(simplify)_
-- **Lightmatter**: Analog Engineering Intern - Summer 2027 · Mountain View, CA · 1mo · [Apply](https://boards.greenhouse.io/lightmatter/jobs/5473774008?utm_source=Simplify&ref=Simplify) _(simplify)_
-- **Lightmatter**: Design Verification Intern · Boston, MA · 24d · [Apply](https://boards.greenhouse.io/lightmatter/jobs/5493962008?utm_source=Simplify&ref=Simplify) _(simplify)_
-- **Lightmatter**: Design Verification Intern · Mountain View, CA · 24d · [Apply](https://boards.greenhouse.io/lightmatter/jobs/5474684008?utm_source=Simplify&ref=Simplify) _(simplify)_
+- **Lightmatter**: Design Verification Intern · Boston, MA · 25d · [Apply](https://boards.greenhouse.io/lightmatter/jobs/5493962008?utm_source=Simplify&ref=Simplify) _(simplify)_
+- **Lightmatter**: Design Verification Intern · Mountain View, CA · 25d · [Apply](https://boards.greenhouse.io/lightmatter/jobs/5474684008?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Lightmatter**: Electrical Engineer Intern · Mountain View, CA · 1mo · [Apply](https://boards.greenhouse.io/lightmatter/jobs/5479814008?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Lightmatter**: Electrical Engineer Intern · Boston, MA · 1mo · [Apply](https://boards.greenhouse.io/lightmatter/jobs/5473816008?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Lightmatter**: Package Layout Automation Intern · Mountain View, CA · 1mo · [Apply](https://boards.greenhouse.io/lightmatter/jobs/5473740008?utm_source=Simplify&ref=Simplify) _(simplify)_
@@ -193,8 +192,7 @@
 - **OpenSesame**: Product Intern · Remote in USA · 23d · [Apply](https://boards.greenhouse.io/opensesame/jobs/8418204?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Paccar**: Electrical Validation Engineering Intern · Mount Vernon, WA · 18d · [Apply](https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Electrical-Validation-Engineer-WA-98273-9671/1461904033/?ats=successfactors&utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Paccar**: Summer Internship - Advanced Controls - Automated Vehicle Diagnostics · Mount Vernon, WA · 18d · [Apply](https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Advanced-Controls-Automated-Vehicle-Diagnostics-WA-98273-9671/1461903833/?ats=successfactors&utm_source=Simplify&ref=Simplify) _(simplify)_
-- **Pacific Northwest National Laboratory**: NSIP Undergraduate Intern - Physical Detection Systems & Deployment · Seattle, WA / Richland, WA · 3d · [Apply](https://careers.pnnl.gov/jobs/16091?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) _(simplify)_
-- **Packsize**: Electrical Engineering Intern - Sustaining Team · Louisville, KY, United States · Dec 19 · [Apply](https://jobright.ai/jobs/info/6aee65e0bd2f33eea72dbcfb?utm_campaign=1048&utm_source=git) _(jobright)_
+- **Pacific Northwest National Laboratory**: NSIP Undergraduate Intern - Physical Detection Systems & Deployment · Seattle, WA / Richland, WA · 4d · [Apply](https://careers.pnnl.gov/jobs/16091?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Parsons**: Computer Engineer Intern · Huntsville, AL · 5d · [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Computer-Engineer-Internship--Summer-2027-_R189637?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Parsons**: Electrical Engineering Intern · Huntsville, AL · 5d · [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Electrical-Engineering-Intern---Summer-2027_R188919?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Peak Energy**: Systems Integration and Test Engineer Intern · Burlingame, CA · 1mo · [Apply](https://peakenergy.com/get-in-touch/careers/jobs?job_id=5272567007&gh_jid=5272567007&utm_source=Simplify&ref=Simplify) _(simplify)_
@@ -205,7 +203,7 @@
 - **Planet Labs**: Electrical Engineer Intern · SF · 1d · [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458174?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Planet Labs**: Radiometry Software Engineering Intern - Calibration & Validation · SF · 2d · [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8496900?utm_source=Simplify&ref=Simplify) _(simplify+zshah)_
 - **PNC Financial Services**: Product Innovation Intern · Philadelphia, PA / Pittsburgh, PA · 12d · [Apply](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Product-Innovation-Undergraduate-Intern_R243716-1?utm_source=Simplify&ref=Simplify) _(simplify)_
-- **Podium**: Product Intern · Lehi, UT · 17d · [Apply](https://job-boards.greenhouse.io/podium81/jobs/8395930?utm_source=Simplify&ref=Simplify) _(simplify)_
+- **Podium**: Product Intern · Lehi, UT · 18d · [Apply](https://job-boards.greenhouse.io/podium81/jobs/8395930?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **PQShield**: Hardware Engineer Intern - Placement Year · Oxford, UK · 23d · [Apply](https://pqshield.com/careers/apply/5049819101?gh_jid=5049819101&utm_source=Simplify&ref=Simplify) _(simplify)_
 - **PTC**: Onshape Site Reliability Engineering Intern (Summer 2027) · Boston, MA, USA · Nov 12, 2026 · [Apply](https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Onshape-Site-Reliability-Engineering-Intern--Summer-2027-_JR112926) _(zshah)_
 - **Qualcomm**: AI/Machine Learning Intern - Interim Engineering Intern - SW · Markham, ON, Canada · 1mo · [Apply](https://qualcomm.eightfold.ai/careers/job/446722176432?utm_source=Simplify&ref=Simplify) _(simplify)_
@@ -236,8 +234,8 @@
 - **Reliable Robotics**: FPGA Design Engineer Intern · Mountain View, CA · 1mo · [Apply](https://jobs.ashbyhq.com/reliable-robotics/131987a0-ede9-4291-9cd2-1aaadabd2a54/application?embed=true&utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Reliable Robotics**: Hardware Test Engineer Intern · Mountain View, CA · 1mo · [Apply](https://jobs.ashbyhq.com/reliable-robotics/0af72d5a-87b7-49a1-b49e-424d28758c9e/application?embed=true&utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Renesas Electronics**: Embedded Electronics Intern · Bourne End, UK · 4d · [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000167214530?utm_source=Simplify&ref=Simplify) _(simplify)_
-- **Renesas Electronics**: Failure Analysis Engineering Intern · Palm Bay, FL · 9d · [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000166304909?utm_source=Simplify&ref=Simplify) _(simplify)_
-- **Renesas Electronics**: Reliability Stress Lab Engineering Intern · Palm Bay, FL · 9d · [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000166307190?utm_source=Simplify&ref=Simplify) _(simplify)_
+- **Renesas Electronics**: Failure Analysis Engineering Intern · Palm Bay, FL · 10d · [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000166304909?utm_source=Simplify&ref=Simplify) _(simplify)_
+- **Renesas Electronics**: Reliability Stress Lab Engineering Intern · Palm Bay, FL · 10d · [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000166307190?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **RFA Engineering**: Software Engineer Intern · Dubuque, IA · 4d · [Apply](https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=1037753a-6f29-4796-93b0-ca64925643cc&utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Rivet Industries**: Hardware Engineer Intern · San Jose, CA / Bellevue, WA · 17d · [Apply](https://jobs.ashbyhq.com/rivet/cf3e621b-a071-40d1-8956-cef7b500b735/application?embed=true&utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Rivian**: Software Engineer Intern - AI Platform, Autonomy · Palo Alto, CA · 29d · [Apply](https://careers.rivian.com/jobs/37339?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) _(simplify)_
@@ -298,7 +296,8 @@
 - **Sygaldry Technologies**: Quantum Hardware Intern · Ann Arbor, MI · 17d · [Apply](https://jobs.ashbyhq.com/sygaldry-technologies/005a422d-62ec-401a-af19-3c84db2909b7/application?embed=true&utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Synopsys**: GPU-Accelerated Design Analysis & Verification Intern · Sunnyvale, CA · 7d · [Apply](https://synopsys.avature.net/careers/JobDetail/20084?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Synopsys**: Hardware-Assisted Verification & Agentic AI Intern · Sunnyvale, CA · 8d · [Apply](https://synopsys.avature.net/careers/JobDetail/20029?utm_source=Simplify&ref=Simplify) _(simplify)_
-- **Tactile Medical**: Digital Firmware Engineer Intern · Minneapolis, MN · 14d · [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009?utm_source=Simplify&ref=Simplify) _(simplify+zshah)_
+- **Tactile Medical**: Digital Firmware Engineer Intern · Minneapolis, MN · 15d · [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009?utm_source=Simplify&ref=Simplify) _(simplify+zshah)_
+- **TAIRC**: Edge/Systems Engineer · Indiana, United States · Dec 19 · [Apply](https://jobright.ai/jobs/info/6b26fa0714df4cb6e63ca27f?utm_campaign=1048&utm_source=git) _(jobright)_
 - **Terranova**: Controls/Robotics Intern · Berkeley, CA · 7d · [Apply](https://jobs.ashbyhq.com/terranova/f4c1bbd8-da21-43a5-918f-bd25aa841656/application?embed=true&utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Terranova**: Embedded Systems Engineer Intern - Summer 2027 · Berkeley, CA · 7d · [Apply](https://jobs.ashbyhq.com/terranova/8d28627e-0828-4acc-833d-cf53c4cce31f/application?embed=true&utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Tesla**: Audio Electronic Design Engineer Intern · Palo Alto, CA / Fremont, CA · 10d · [Apply](https://www.tesla.com/careers/search/job/291563?utm_source=Simplify&ref=Simplify) _(simplify)_
@@ -334,20 +333,24 @@
 - **Vexra Engineering**: Reliability Engineering Intern · Andover, MA, United States · Dec 19 · [Apply](https://jobright.ai/jobs/info/6b26c46db389ac6326ac60a8?utm_campaign=1048&utm_source=git) _(jobright)_
 - **Western Digital**: Hardware Engineering Intern · 6 locationsFremont, CA / Rochester, MN / San Jose, CA / Irvine, CA / Colorado Springs, CO / Longmont, CO · 1mo · [Apply](https://jobs.smartrecruiters.com/WesternDigital/744000160975864?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Woven**: Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship) · Palo Alto, CA · Dec 08, 2026 · [Apply](https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd) _(zshah)_
-- **WSP in the U.S.**: Electrical Engineering (Substation) Intern - Summer 2027 · Saint Louis, MO, United States · Dec 19 · [Apply](https://jobright.ai/jobs/info/6af6111d8cc703bba47af8e1?utm_campaign=1048&utm_source=git) _(jobright)_
+- **WSP in the U.S.**: Electrical Engineering (Renewable Transmission Interconnections) Intern – Summer 2027 · Billings, MT, United States · Dec 19 · [Apply](https://jobright.ai/jobs/info/6ad254ac5290d4375c45252b?utm_campaign=1048&utm_source=git) _(jobright)_
+- **WSP in the U.S.**: Electrical Engineering Intern (Substation) - Summer 2027 · Burnsville, MN, United States · Dec 19 · [Apply](https://jobright.ai/jobs/info/6af62f6ea4a5218a07e841eb?utm_campaign=1048&utm_source=git) _(jobright)_
 - **York Space Systems**: Space Vehicle Electrical Engineer Intern · Greenwood Village, CO · 1mo · [Apply](https://jobs.dayforcehcm.com/en-US/yss/CANDIDATEPORTAL/jobs/4730?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Zoox**: Hardware Engineer Intern - Vehicle Systems · Foster City, CA · 1mo · [Apply](https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b/apply?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Zoox**: Process Improvement Intern - Customer Support · Foster City, CA · 29d · [Apply](https://jobs.lever.co/zoox/7ff6f68a-52bd-48ab-87d4-029bcc43fa9f/apply?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **↳**: (DoW SkillBridge), Specialist, Systems Engineer - RC-135 Mission Systems Computer Systems Admin · Offutt Air Force Base, Nebraska, United States · Dec 19 · [Apply](https://jobright.ai/jobs/info/6aecf01b3967d67f635a12ca?utm_campaign=1048&utm_source=git) _(jobright)_
-- **↳**: Electrical Engineering (Substation) Intern - Summer 2027 · Lake Oswego, OR, United States · Dec 19 · [Apply](https://jobright.ai/jobs/info/6ace6e23bb78de94580d5ffc?utm_campaign=1048&utm_source=git) _(jobright)_
+- **↳**: DoW SkillBridge – Remote Mission Systems Engineering Support Fellow · Rockville, MD, United States · Dec 19 · [Apply](https://jobright.ai/jobs/info/6b1468a5a46132e54641917f?utm_campaign=1048&utm_source=git) _(jobright)_
+- **↳**: Electrical Engineering (Substation) Intern - Summer 2027 · Saint Louis, MO, United States · Dec 19 · [Apply](https://jobright.ai/jobs/info/6a997bcaad752e2ad54ffc1e?utm_campaign=1048&utm_source=git) _(jobright)_
 - **↳**: Electrical Engineering (Substation) Intern - Summer 2027 · Maitland, FL, United States · Dec 19 · [Apply](https://jobright.ai/jobs/info/6aa411418275e3a21175ec02?utm_campaign=1048&utm_source=git) _(jobright)_
 - **↳**: Electrical Engineering (Substation) Intern - Summer 2027 · Hailey, ID, United States · Dec 19 · [Apply](https://jobright.ai/jobs/info/6b106b909889c8801051a0b2?utm_campaign=1048&utm_source=git) _(jobright)_
-- **↳**: Electrical Engineering (Substation) Intern - Summer 2027 · Overland Park, KS, United States · Dec 19 · [Apply](https://jobright.ai/jobs/info/6aa4134a422289703bd64f8c?utm_campaign=1048&utm_source=git) _(jobright)_
+- **↳**: Electrical Engineering (Substation) Intern - Summer 2027 · Lake Oswego, OR, United States · Dec 19 · [Apply](https://jobright.ai/jobs/info/6ace6e23bb78de94580d5ffc?utm_campaign=1048&utm_source=git) _(jobright)_
 - **↳**: Electrical Engineering (Substation) Intern - Summer 2027 · Syracuse, NY, United States · Dec 19 · [Apply](https://jobright.ai/jobs/info/6abecbae0e027c0f3b39b18f?utm_campaign=1048&utm_source=git) _(jobright)_
-- **↳**: Electrical Engineering Intern (Substation) - Summer 2027 · Burnsville, MN, United States · Dec 19 · [Apply](https://jobright.ai/jobs/info/6af62f6ea4a5218a07e841eb?utm_campaign=1048&utm_source=git) _(jobright)_
+- **↳**: Electrical Engineering (Substation) Intern - Summer 2027 · Overland Park, KS, United States · Dec 19 · [Apply](https://jobright.ai/jobs/info/6aa4134a422289703bd64f8c?utm_campaign=1048&utm_source=git) _(jobright)_
+- **↳**: Fuel Performance Model Validation Intern · Bellevue, WA, United States · Dec 19 · [Apply](https://jobright.ai/jobs/info/6b13474694d171c12f0e0c6f?utm_campaign=1048&utm_source=git) _(jobright)_
 - **↳**: Manufacturing Engineering Intern · San Marcos, CA, United States · Dec 19 · [Apply](https://jobright.ai/jobs/info/6aedfb11e0c9de7b05f886ca?utm_campaign=1048&utm_source=git) _(jobright)_
+- **↳**: Systems Engineering Intern for Combat Vehicles/Weapon Systems - Summer 2026 · Sterling Heights, MI, United States · Dec 19 · [Apply](https://jobright.ai/jobs/info/6b01d9a2af6fea8c089b7df4?utm_campaign=1048&utm_source=git) _(jobright)_
 
-## Product / Program Management (71)
+## Product / Program Management (72)
 
 - **ABB**: Product Management Intern · New Berlin, WI · 1mo · [Apply](https://abb.wd3.myworkdayjobs.com/external_career_page/job/New-Berlin-Wisconsin-United-States-of-America/Product-Management-Intern-Drive-Products---Summer-2027_JR00047254?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Addepar**: Product Analyst Intern · NYC · 1mo · [Apply](https://job-boards.greenhouse.io/addepar1/jobs/8910306002?utm_source=Simplify&ref=Simplify) _(simplify)_
@@ -401,6 +404,7 @@
 - **Salesforce**: Product & Program Management Intern · SF / NYC · 1d · [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808-1?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Salesforce**: Product & Program Management Intern · SF / NYC · 1d · [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Sallie Mae**: College Intern - Product Management - Student Lending · Newark, DE · 10d · [Apply](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/College-Intern---Product-Management-Student-Lending_R26_000743?utm_source=Simplify&ref=Simplify) _(simplify)_
+- **Sanofi**: 2027 Summer Co-op Drug Product Development and Biopharmaceutics, Framingham, MA · Framingham, MA, United States · Dec 19 · [Apply](https://jobright.ai/jobs/info/6b25a74914df4cb6e63c6358?utm_campaign=1048&utm_source=git) _(jobright)_
 - **Santander**: Digital Product Management & Transformation Intern · Miami, FL / NYC · 1d · [Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Seaman Corporation**: Product Management & Pricing Intern · Wooster, OH · 10d · [Apply](https://jobs.dayforcehcm.com/en-US/seamancorp/CANDIDATEPORTAL/jobs/4207?utm_source=Simplify&ref=Simplify) _(simplify)_
 - **Smartsheet**: Product Management Intern - Vsactual Team · Bellevue, WA · 9d · [Apply](https://job-boards.greenhouse.io/smartsheetur/jobs/8471315?utm_source=Simplify&ref=Simplify) _(simplify)_
